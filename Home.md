@@ -5,6 +5,10 @@ Launch the units tests for donation fees:
 ```bash
 ./vendor/bin/phpunit --bootstrap vendor/autoload.php tests/Unit/DonationFeeTest.php
 ```
+OR (???)
+```bash
+./vendor/bin/phpunit --config phpunit.xml --bootstrap vendor/autoload.php tests/Feature/ProjectTest.php
+```
 
 launch the Project test (service test):
 ```bash
